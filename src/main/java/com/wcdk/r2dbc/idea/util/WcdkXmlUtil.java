@@ -27,7 +27,9 @@ public final class WcdkXmlUtil {
         if (!"repository".equals(xmlFile.getRootTag().getLocalName())) return false;
         var prolog = xmlFile.getDocument().getProlog();
         var doctype = prolog == null ? null : prolog.getDoctype();
-        return doctype != null && WCDK_DOCTYPE.equals(doctype.getPublicId());
+        // 项目也可通过 SYSTEM 声明引用 WCDK 仓库 DTD。
+        return doctype != null && (WCDK_DOCTYPE.equals(doctype.getPublicId())
+                || "wcdk-r2dbc-repository.dtd".equals(doctype.getSystemId()));
     }
 
     public static final String WCDK_DOCTYPE = "-//WCDK/wcdk-r2dbc";

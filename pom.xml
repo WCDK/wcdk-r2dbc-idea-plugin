@@ -30,18 +30,6 @@
         </repository>
     </repositories>
 
-    <!-- The IDEA distribution provides these classes at runtime. The ZIP is unpacked
-         into target and all platform/plugin JARs are used only as a compile classpath. -->
-    <dependencies>
-        <dependency>
-            <groupId>com.jetbrains.intellij.idea</groupId>
-            <artifactId>ideaIC</artifactId>
-            <version>2024.3.6</version>
-            <type>zip</type>
-            <scope>provided</scope>
-        </dependency>
-    </dependencies>
-
     <build>
         <directory>${project.basedir}/target</directory>
         <finalName>wcdk-r2dbc-idea-plugin-${project.version}</finalName>
