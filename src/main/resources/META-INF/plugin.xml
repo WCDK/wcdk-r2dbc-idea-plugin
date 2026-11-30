@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.wcdk.r2dbc.idea</id>
     <name>WCDK R2DBC Support</name>
-    <version>0.1.1</version>
+    <version>0.1.2</version>
     <vendor email="support@wcdk.com" url="https://github.com/wcdk">WCDK</vendor>
     <logo>icons/wcdk-logo.png</logo>
     <description><![CDATA[
